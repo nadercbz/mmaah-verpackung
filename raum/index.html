@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mmaah Verpackungen · 3D Raum</title>
+<meta name="description" content="Begehbarer 3D Raum mit allen Mmaah Verpackungen im Regal und den Druckdesigns an der Wand.">
+<link rel="icon" href="../assets/img/logo.svg">
+<link rel="stylesheet" href="css/raum.css?v=20261205a">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="bild" aria-label="3D Raum mit Regal und Verpackungen"></canvas>
+
+<div id="laden" role="status">
+  <img src="../assets/img/logo.svg" alt="Mmaah" class="laden-logo">
+  <p class="laden-titel">Der Verpackungsraum</p>
+  <div class="balken"><i id="fortschritt"></i></div>
+  <p class="laden-status" id="ladestatus">Raum wird aufgebaut</p>
+</div>
+
+<div id="start" hidden>
+  <div class="start-karte">
+    <h1>Der Verpackungsraum</h1>
+    <p class="start-lead">Alle Mmaah Verpackungen im Regal, die Druckdesigns an der Wand. Geh hin, nimm eine in die Hand.</p>
+    <ul class="steuerung nur-maus">
+      <li><kbd>Klick</kbd><span>Maus fangen, dann schaut die Maus</span></li>
+      <li><kbd>W A S D</kbd><span>laufen, mit <kbd>Shift</kbd> schneller</span></li>
+      <li><kbd>Klick</kbd><span>auf den Boden: dorthin laufen, auf eine Verpackung: hingehen</span></li>
+      <li><kbd>E</kbd><span>Verpackung ansehen und zurücklegen</span></li>
+      <li><kbd>G</kbd><span>Galerie mit allen Verpackungen</span></li>
+      <li><kbd>Esc</kbd><span>Maus wieder freigeben</span></li>
+    </ul>
+    <ul class="steuerung nur-touch">
+      <li><kbd>Links ziehen</kbd><span>laufen</span></li>
+      <li><kbd>Rechts wischen</kbd><span>umschauen</span></li>
+      <li><kbd>Tippen</kbd><span>auf den Boden: hinlaufen, auf eine Verpackung: ansehen</span></li>
+    </ul>
+    <button class="knopf haupt" id="los">Raum betreten</button>
+    <p class="credit" id="credit" hidden></p>
+  </div>
+</div>
+
+<header id="kopf">
+  <a class="marke" href="../" title="Zur Projektseite"><img src="../assets/img/logo.svg" alt="Mmaah"><span>Verpackungen</span></a>
+  <div class="kopf-knoepfe">
+    <button class="rund" id="tonknopf" aria-pressed="true" aria-label="Ton aus" title="Ton an oder aus (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="welle" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+    <button class="rund" id="hilfeknopf" aria-label="Steuerung anzeigen" title="Steuerung (H)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 9a3 3 0 1 1 4 2.8c-.8.3-1.2 1-1.2 1.8V15"/><circle cx="12" cy="18.5" r=".6"/></svg></button>
+  </div>
+</header>
+
+<div id="fadenkreuz" aria-hidden="true"><i></i></div>
+<div id="hinweis" aria-live="polite" hidden><b id="hinweis-name"></b><span id="hinweis-aktion"></span></div>
+<div id="pause" hidden>Klick ins Bild, um weiterzugehen</div>
+
+<button class="knopf galerie" id="galerieknopf" title="Galerie (G)">Galerie</button>
+
+<div id="stick" aria-hidden="true"><i></i></div>
+
+<aside id="ansicht" hidden aria-label="Verpackung im Detail">
+  <p class="gruppe" id="a-gruppe"></p>
+  <h2 id="a-name"></h2>
+  <p class="ko" id="a-ko"></p>
+  <dl class="fakten" id="a-fakten"></dl>
+  <p class="a-text" id="a-text"></p>
+  <div class="a-knoepfe">
+    <button class="knopf" id="a-drehen">Drehen anhalten</button>
+    <button class="knopf" id="a-oeffnen">Öffnen</button>
+    <button class="knopf" id="a-flach">Auffalten</button>
+    <button class="knopf" id="a-design">Design flach ansehen</button>
+    <button class="knopf haupt" id="a-zurueck">Zurücklegen</button>
+  </div>
+  <p class="a-tipp">Ziehen dreht die Verpackung. <span class="nur-maus">E oder Esc legt sie zurück.</span></p>
+</aside>
+
+<div id="galerie" hidden role="dialog" aria-modal="true" aria-labelledby="g-titel">
+  <div class="g-kopf"><h2 id="g-titel">Galerie</h2><button class="rund" id="g-zu" aria-label="Galerie schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <h3>Raumplan</h3>
+  <div class="g-plan"><canvas id="g-plan" aria-label="Grundriss des Raums mit allen Verpackungen"></canvas><p class="g-plan-tipp" id="g-plan-tipp">Punkt antippen springt zur Verpackung, freie Fläche antippen springt dorthin.</p></div>
+  <h3>Unsere Entwürfe</h3><div class="g-raster" id="g-entwurf"></div>
+  <h3>Bestand von Andreas</h3><div class="g-raster" id="g-bestand"></div>
+  <h3>Renders und Druckdesigns</h3><div class="g-bilder" id="g-bilder"></div>
+</div>
+
+<div id="flach" hidden role="dialog" aria-modal="true" aria-labelledby="f-titel">
+  <div class="f-kopf"><h2 id="f-titel"></h2><div class="f-tabs" id="f-tabs"></div><button class="rund" id="f-zu" aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="f-bild"><img id="f-bild" alt=""></div>
+</div>
+
+<script src="../data/pakete.js"></script>
+<script src="../tex/meta.js"></script>
+<script type="module" src="js/main.js?v=20261205a"></script>
+</body>
+</html>

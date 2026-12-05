@@ -1,0 +1,30 @@
+{
+ "tonemapping": "neutral",
+ "belichtung": 1.0,
+ "bloom_staerke": 0.55,
+ "leucht_verstaerkung": 1.4,
+ "bloom_praefixe": [
+  "emissiv_"
+ ],
+ "hinweis": "Licht ist mit AgX in die Basecolor gebacken (unlit). Neutral bei Belichtung 1 laesst die gebackenen Farben fast unveraendert.",
+ "sonne_richtung_gltf": [
+  -0.3254,
+  -0.3209,
+  -0.8894
+ ],
+ "boden_glanz": {
+  "datei": "modelle/raum_boden_glanz.jpg",
+  "art": "Glanzmaske Terrazzo, hell = glatt (Rauheit etwa 0,22), dunkel = matter (0,42)",
+  "abbildung": "u = (x + 10,5) / 21, v = (z + 6,5) / 13 in glTF Metern (x nach rechts, z zum Betrachter), Boden y = 0"
+ },
+ "aussen": {
+  "objekt": "aussen_strasse",
+  "art": "unlit Ebene 8 m vor der Suedwand mit dem Blick auf Strasse und Himmel (HDRI german_town_street, CC0)"
+ },
+ "caddy": {
+  "glb": "modelle/caddy.glb",
+  "platz": "platz_caddy",
+  "kollision": "kol_caddy",
+  "credit": "Grundmodell: \"Volkswagen caddy 2017\" von achrixx, CC BY 4.0, https://sketchfab.com/3d-models/volkswagen-caddy-2017-c24d80a2aae249fbb3ca6293a9d961b5, umgebaut zum Caddy Maxi Kastenwagen mit Mmaah Folierung"
+ }
+}

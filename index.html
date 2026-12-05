@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mmaah Verpackungen</title>
+<meta name="description" content="Mmaah Verpackungsprojekt: ToGo groß und klein, Bucket in Dönerbox Form, Cinnamon Pancake Tasche. Formen berechnet, 3D Modelle, Schnittmuster 1:1 und Designs.">
+<meta property="og:title" content="Mmaah Verpackungsprojekt">
+<meta property="og:image" content="https://nadercbz.github.io/mmaah-verpackung/img/lineup.jpg">
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="css/style.css?v=20261202g">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a href="#top" aria-label="Nach oben"><img src="assets/img/logo.svg" alt="Mmaah"></a>
+  <ul>
+    <li><a href="#briefing">Briefing</a></li>
+    <li><a href="#rechnung">Rechnung</a></li>
+    <li><a href="#big">Big Box</a></li>
+    <li><a href="#mini">Mini</a></li>
+    <li><a href="#bucket">Bucket</a></li>
+    <li><a href="#pocket">Pocket</a></li>
+    <li><a href="#design">Design</a></li>
+    <li><a href="#downloads">Downloads</a></li>
+    <li><a href="raum/">3D Raum</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <p class="eyebrow"><b>Mmaah</b> · Verpackungsprojekt · Stand 02.12.2026</p>
+  <h1 class="d">Neue Verpackung<span class="ko">포장 · 맛있게</span></h1>
+  <p class="lead">Vier Verpackungen, eine Familie. Erst die perfekte Form berechnet, dann das Design darüber gelegt, so wie Andreas es wollte. Jede Form ist als 3D Modell zum Falten da, mit Schnittmuster im Maßstab 1:1 zum Nachbauen und Befüllen.</p>
+  <p style="margin:28px 0 0"><a class="btn" href="raum/">3D Raum begehen</a></p>
+  <div class="hero-bild"><img src="img/lineup.jpg" alt="The Bucket, The Big Box, The Mini und The Pocket als fotorealistischer Render" width="1800" height="1125"></div>
+  <div class="fakten" id="fakten"></div>
+</div></header>
+
+<section id="briefing"><div class="wrap">
+  <p class="eyebrow"><b>01</b> · Was Andreas wollte, was geliefert ist</p>
+  <h2 class="d">Briefing <span class="t-orange">abgehakt</span></h2>
+  <p class="intro">Jeder Punkt aus der Mail vom 27.11.2026 und wo er gelöst ist. Annahmen stehen ganz unten unter Offene Punkte.</p>
+  <ul class="brief" id="brief"></ul>
+</div></section>
+
+<section id="rechnung"><div class="wrap">
+  <p class="eyebrow"><b>02</b> · Form zuerst, dann Design</p>
+  <h2 class="d">Die Rechnung</h2>
+  <p class="intro">Alle Maße der alten Formen stammen aus der echten Stanzzeichnung vom 02.12.2026: Boden, Schrägmaß der Wände und Ausladung oben direkt aus den Vektoren der PDFs gelesen, die echte Wandhöhe daraus gerechnet. Das Volumen ist exakt gerechnet: ebener Boden, geneigte Wände, Querschnitt über die Höhe integriert.</p>
+  <div class="rechnung">
+    <div class="karte">
+      <h3 class="d">Volumen</h3>
+      <table id="tab-vol"></table>
+      <div class="balken" id="balken"></div>
+      <pre class="formel">V(h) = L·W·h + (L·t<sub>w</sub> + W·t<sub>l</sub>)·h² + 4/3·t<sub>l</sub>·t<sub>w</sub>·h³
+L, W = Boden · h = Höhe · t = Ausladung je mm Höhe (Wandneigung bleibt gleich)</pre>
+    </div>
+    <div class="karte rechner">
+      <h3 class="d">Big Box Rechner</h3>
+      <p style="margin:0;color:rgba(252,250,247,.75);font-size:15px">Boden 170 x 90 und Wandwinkel der Big Box bleiben, nur die Höhe ändert sich. Regel: höchstens 10 % weniger als Form 1.</p>
+      <label for="hoehe"><span>Wandhöhe</span><span id="hoehe-wert"></span></label>
+      <input type="range" id="hoehe" min="38" max="70" step="0.5">
+      <div class="wert" id="vol-wert"></div>
+      <div id="vol-prozent" style="font-family:var(--mono);font-size:14px;margin-top:6px"></div>
+      <span class="ampel" id="ampel"></span>
+      <p style="font-size:14px;color:rgba(252,250,247,.7);margin:16px 0 0" id="rechner-fazit"></p>
+    </div>
+  </div>
+  <div class="karte" style="margin-top:24px">
+    <h3 class="d">Bucket: welche Dönerbox?</h3>
+    <div id="bucket-text"></div>
+  </div>
+</div></section>
+
+<main id="pakete"></main>
+
+<section id="design"><div class="wrap">
+  <p class="eyebrow"><b>04</b> · Design System</p>
+  <h2 class="d">Eine Familie, <span class="t-orange">vier Namen</span></h2>
+  <p class="intro">Orientierung ist The Bucket: englischer Name plus Hangul, die Zunge in der orangen Pille, große Schrift, Attitude im Text. Jede Verpackung hat ihre eigene Farbe und ihren eigenen Spruch auf Koreanisch mit Übersetzung, warm und mit Augenzwinkern.</p>
+  <div class="namen" id="namen"></div>
+  <div class="farben">
+    <div><i style="background:#4f0423"></i><span>Aubergine #4f0423</span></div>
+    <div><i style="background:#ff4005"></i><span>Orange #ff4005</span></div>
+    <div><i style="background:#3b8bff"></i><span>Blau #3b8bff</span></div>
+    <div><i style="background:#2e0214"></i><span>Plum tief #2e0214</span></div>
+    <div><i style="background:#fcfaf7"></i><span>Creme #fcfaf7</span></div>
+  </div>
+  <p class="intro" style="margin-top:24px;font-size:16px">Schrift im Entwurf: Archivo Black als freier Ersatz für National 2 Black (CI Lizenz liegt bei Mmaah, für den Druck wird getauscht), Black Han Sans für Hangul. Logo, Zunge und EAT KOREAN Badge sind die Original SVGs aus der Brand Guideline. Logo nach Guideline S. 29 bis 32: immer Orange Rot, nur auf Weiß oder Aubergine, nie umgefärbt, gedreht oder verzerrt, mit Schutzraum. Deshalb steht The Mini auf weißem Karton und das Logo sitzt auf jeder Vorderwand unter der Frontlasche, wo es auch geschlossen frei bleibt.</p>
+</div></section>
+
+<section id="downloads"><div class="wrap">
+  <p class="eyebrow"><b>05</b> · Zum Basteln</p>
+  <h2 class="d">Downloads</h2>
+  <p class="intro">Schnittmuster als PDF in A3, bei 100 % drucken (nicht „an Seite anpassen“), der 50 mm Balken unten rechts ist das Kontrollmaß. Rot schneiden, grün gestrichelt falzen. Die Druckdesigns liegen als SVG mit Stanzebene bei.</p>
+  <table id="tab-dl"></table>
+</div></section>
+
+<section id="higgsfield"><div class="wrap">
+  <p class="eyebrow"><b>06</b> · Visualisierung</p>
+  <h2 class="d">Renders</h2>
+  <p class="intro">Alle Bilder sind maßgenau aus den berechneten Schnittmustern gefaltet und in Blender Cycles mit Raytracing gerendert: 0,5 mm Karton mit Kraft Innenseite und sichtbarer Schnittkante, runde Falzkanten, echte Lüftungslöcher und Schlitz, satinierter Drucklack, Produkt Studio mit Softbox, Streiflichtern und Bounce, 85 mm Objektiv. Die Druckdesigns liegen mit 16 Pixel pro Millimeter als Textur drauf. Das Studiolicht ist zusätzlich in jede Verpackung gebacken: die 3D Modelle oben zeigen geschlossen genau diese Blender Beleuchtung, beim Falten wechseln sie auf Live Licht. Für Moodbilder mit Händen und Straße sind die Higgsfield Prompts fertig, mit den Renders als Referenz.</p>
+  <div class="bilder zwei" style="margin-top:28px"><img src="img/big_detail.jpg" alt="Nahaufnahme The Big Box: Lüftungslöcher, Frontlasche, Logo" loading="lazy"><img src="img/lineup.jpg" alt="Alle Verpackungen im Studio" loading="lazy"></div>
+  <div class="prompts" id="prompts"></div>
+</div></section>
+
+<section id="offen"><div class="wrap">
+  <p class="eyebrow"><b>07</b> · Ehrlich</p>
+  <h2 class="d">Offene Punkte</h2>
+  <ol class="offen intro" id="offen-liste"></ol>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="assets/img/logo.svg" alt="Mmaah">
+  <p>Mmaah Berlin GmbH · Verpackungsprojekt · Konzept, Berechnung und Design: Nader Ait-Laouad, Shuto Crew · Entwurf, nicht zum Druck freigegeben.</p>
+</div></footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script src="data/pakete.js"></script>
+<script src="tex/meta.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

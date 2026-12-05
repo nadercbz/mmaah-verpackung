@@ -1,0 +1,671 @@
+{
+ "stand": "2026-12-02",
+ "quelle_masse": "site/data/pakete.js",
+ "raum": {
+  "glb": "modelle/raum.glb",
+  "glb_vorhanden": true,
+  "lightmap": "modelle/raum_lm.jpg",
+  "lightmap_vorhanden": false,
+  "lightmap_staerke": 1.0,
+  "info": {
+   "tonemapping": "neutral",
+   "belichtung": 1.0,
+   "bloom_staerke": 0.55,
+   "leucht_verstaerkung": 1.4,
+   "bloom_praefixe": [
+    "emissiv_"
+   ],
+   "hinweis": "Licht ist mit AgX in die Basecolor gebacken (unlit). Neutral bei Belichtung 1 laesst die gebackenen Farben fast unveraendert.",
+   "sonne_richtung_gltf": [
+    -0.3254,
+    -0.3209,
+    -0.8894
+   ],
+   "boden_glanz": {
+    "datei": "modelle/raum_boden_glanz.jpg",
+    "art": "Glanzmaske Terrazzo, hell = glatt (Rauheit etwa 0,22), dunkel = matter (0,42)",
+    "abbildung": "u = (x + 10,5) / 21, v = (z + 6,5) / 13 in glTF Metern (x nach rechts, z zum Betrachter), Boden y = 0"
+   },
+   "aussen": {
+    "objekt": "aussen_strasse",
+    "art": "unlit Ebene 8 m vor der Suedwand mit dem Blick auf Strasse und Himmel (HDRI german_town_street, CC0)"
+   },
+   "caddy": {
+    "glb": "modelle/caddy.glb",
+    "platz": "platz_caddy",
+    "kollision": "kol_caddy",
+    "credit": "Grundmodell: \"Volkswagen caddy 2017\" von achrixx, CC BY 4.0, https://sketchfab.com/3d-models/volkswagen-caddy-2017-c24d80a2aae249fbb3ca6293a9d961b5, umgebaut zum Caddy Maxi Kastenwagen mit Mmaah Folierung"
+   }
+  }
+ },
+ "pakete": [
+  {
+   "id": "big",
+   "name": "THE BIG BOX",
+   "ko": "빅박스",
+   "gruppe": "entwurf",
+   "masse": "Boden 170 x 90 mm · Höhe 50 mm",
+   "volumen_ml": 965,
+   "text": "ToGo groß und verschließbar. Der Deckel hängt an der Hinterwand, Schürzen legen sich über die Seiten, die Klick Zunge geht in den Schlitz der Vorderwand. Zwei Handgriffe, kein Sticker.",
+   "glb": "modelle/pakete/big.glb",
+   "platz": "platz_big",
+   "druck": [
+    "../druck/big.png",
+    "../schnitt/big.svg"
+   ],
+   "renders": [
+    "../img/big_detail.jpg",
+    "../img/big_offen.jpg",
+    "../img/big_zu.jpg",
+    "galerie/big.jpg"
+   ],
+   "faltbar": true,
+   "stehend": false,
+   "textur": "../tex/big_web.jpg",
+   "baked": "../tex/big_baked_web.jpg",
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/big_1024.jpg"
+   },
+   "baked_stufen": {
+    "1024": "tex/big_baked_1024.jpg",
+    "2048": "tex/big_baked_2048.jpg"
+   }
+  },
+  {
+   "id": "mini",
+   "name": "THE MINI",
+   "ko": "미니",
+   "gruppe": "entwurf",
+   "masse": "Boden 127 x 67 mm · Höhe 50 mm",
+   "volumen_ml": 578,
+   "text": "ToGo klein mit derselben Konstruktion und demselben Verschluss wie die Big Box.",
+   "glb": "modelle/pakete/mini.glb",
+   "platz": "platz_mini",
+   "druck": [
+    "../druck/mini.png",
+    "../schnitt/mini.svg"
+   ],
+   "renders": [
+    "../img/mini_offen.jpg",
+    "../img/mini_zu.jpg",
+    "galerie/mini.jpg"
+   ],
+   "faltbar": true,
+   "stehend": false,
+   "textur": "../tex/mini_web.jpg",
+   "baked": "../tex/mini_baked_web.jpg",
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/mini_1024.jpg"
+   },
+   "baked_stufen": {
+    "1024": "tex/mini_baked_1024.jpg",
+    "2048": "tex/mini_baked_2048.jpg"
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "THE BUCKET",
+   "ko": "버킷",
+   "gruppe": "entwurf",
+   "masse": "Boden 140 x 110 mm · Höhe 54 mm",
+   "volumen_ml": 996,
+   "text": "Dönerbox Form mit integriertem Verschluss. Inhouse offen wie ein Tray, Außer Haus geschlossen. Gleicher Handgriff wie Big Box und Mini.",
+   "glb": "modelle/pakete/bucket.glb",
+   "platz": "platz_bucket",
+   "druck": [
+    "../druck/bucket.png",
+    "../schnitt/bucket.svg"
+   ],
+   "renders": [
+    "../img/bucket_offen.jpg",
+    "../img/bucket_zu.jpg",
+    "galerie/bucket.jpg"
+   ],
+   "faltbar": true,
+   "stehend": false,
+   "textur": "../tex/bucket_web.jpg",
+   "baked": "../tex/bucket_baked_web.jpg",
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/bucket_1024.jpg"
+   },
+   "baked_stufen": {
+    "1024": "tex/bucket_baked_1024.jpg",
+    "2048": "tex/bucket_baked_2048.jpg"
+   }
+  },
+  {
+   "id": "pocket",
+   "name": "THE POCKET",
+   "ko": "포켓",
+   "gruppe": "entwurf",
+   "masse": "Innen 130 x 130 mm · Seitenfalte 14 mm",
+   "volumen_ml": 237,
+   "text": "Quadratische Tasche aus dünnem Karton für den Cinnamon Pancake. Steckdeckel statt Sticker, Daumenkerbe zum Rausziehen.",
+   "glb": "modelle/pakete/pocket.glb",
+   "platz": "platz_pocket",
+   "druck": [
+    "../druck/pocket.png",
+    "../schnitt/pocket.svg"
+   ],
+   "renders": [
+    "../img/pocket_zu.jpg",
+    "galerie/pocket.jpg"
+   ],
+   "faltbar": true,
+   "stehend": true,
+   "textur": "../tex/pocket_web.jpg",
+   "baked": "../tex/pocket_baked_web.jpg",
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/pocket_1024.jpg"
+   },
+   "baked_stufen": {
+    "1024": "tex/pocket_baked_1024.jpg",
+    "2048": "tex/pocket_baked_2048.jpg"
+   }
+  },
+  {
+   "id": "tray2",
+   "name": "INHOUSE TRAY",
+   "ko": "트레이",
+   "gruppe": "entwurf",
+   "masse": "Boden 135 x 85 mm · Höhe 49 mm",
+   "volumen_ml": 676,
+   "text": "Form 2 bleibt als offenes Inhouse Tray, gleicher Boden wie die Big Box.",
+   "glb": "modelle/pakete/tray2.glb",
+   "platz": "platz_tray2",
+   "druck": [
+    "../druck/tray2.png",
+    "../schnitt/tray2.svg"
+   ],
+   "renders": [
+    "galerie/tray2.jpg"
+   ],
+   "faltbar": true,
+   "stehend": false,
+   "textur": "../tex/tray2_web.jpg",
+   "baked": null,
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/tray2_1024.jpg"
+   }
+  },
+  {
+   "id": "tray3",
+   "name": "INHOUSE TRAY S",
+   "ko": "트레이",
+   "gruppe": "entwurf",
+   "masse": "Boden 107 x 68 mm · Höhe 38,7 mm",
+   "volumen_ml": 355,
+   "text": "Form 3 bleibt als offenes Inhouse Tray, gleicher Boden wie The Mini.",
+   "glb": "modelle/pakete/tray3.glb",
+   "platz": "platz_tray3",
+   "druck": [
+    "../druck/tray3.png",
+    "../schnitt/tray3.svg"
+   ],
+   "renders": [
+    "galerie/tray3.jpg"
+   ],
+   "faltbar": true,
+   "stehend": false,
+   "textur": "../tex/tray3_web.jpg",
+   "baked": null,
+   "glb_vorhanden": true,
+   "textur_stufen": {
+    "1024": "tex/tray3_1024.jpg"
+   }
+  },
+  {
+   "id": "togo",
+   "name": "To go Box",
+   "gruppe": "bestand",
+   "masse": "180 x 100 x 50 mm",
+   "volumen_ml": null,
+   "text": "Die heutige To go Box (Form 1) mit Ohrenverschluss, rot bedruckt mit KOREAN BBQ EXPRESS. Die Big Box ersetzt sie.",
+   "glb": "modelle/pakete/togo.glb",
+   "platz": "platz_togo",
+   "druck": [
+    "bilder/muster/togo.jpg"
+   ],
+   "renders": [
+    "galerie/togo.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "schachtel",
+    "unten": [
+     180,
+     100
+    ],
+    "oben": [
+     200,
+     120
+    ],
+    "h": 49,
+    "farbe": "#ce252c"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/mmaah To go Box 180x100x50mm.pdf",
+   "druckbild": true
+  },
+  {
+   "id": "beilage",
+   "name": "Beilagenbox",
+   "gruppe": "bestand",
+   "masse": "100 x 100 x 50 mm",
+   "volumen_ml": null,
+   "text": "Kleine Box für Beilagen, gleiche Bauart wie die To go Box.",
+   "glb": "modelle/pakete/beilage.glb",
+   "platz": "platz_beilage",
+   "druck": [
+    "bilder/muster/beilage.jpg"
+   ],
+   "renders": [
+    "galerie/beilage.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "schachtel",
+    "unten": [
+     100,
+     100
+    ],
+    "oben": [
+     116,
+     116
+    ],
+    "h": 50,
+    "farbe": "#ce252c"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Beilagenbox  100x100x50.pdf",
+   "druckbild": true
+  },
+  {
+   "id": "deckelbox",
+   "name": "Box mit Deckel",
+   "gruppe": "bestand",
+   "masse": "120 x 120 x 85 mm",
+   "volumen_ml": null,
+   "text": "Box mit angeschlagenem Deckel, Deckelfläche 152 x 152 mm laut Muster. Das ist der heutige Bucket. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/deckelbox.glb",
+   "platz": "platz_deckelbox",
+   "druck": [
+    "bilder/muster/deckelbox.jpg"
+   ],
+   "renders": [
+    "galerie/deckelbox.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "schachtel",
+    "unten": [
+     120,
+     120
+    ],
+    "oben": [
+     152,
+     152
+    ],
+    "h": 85,
+    "farbe": "#f4efe6"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Box mit Deckel 120x120x85mm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "boot_k",
+   "name": "Papierboot klein",
+   "gruppe": "bestand",
+   "masse": "107 x 68 x 40 mm",
+   "volumen_ml": null,
+   "text": "Offene Schale für Snacks und Pommes, klein. Das ist Form 3, im neuen Design das Inhouse Tray S. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/boot_k.glb",
+   "platz": "platz_boot_k",
+   "druck": [
+    "bilder/muster/boot_k.jpg"
+   ],
+   "renders": [
+    "galerie/boot_k.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "schale",
+    "unten": [
+     107,
+     68
+    ],
+    "oben": [
+     127,
+     88
+    ],
+    "h": 38.7,
+    "farbe": "#f4efe6"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Papierboot klein107x68x40mm  .pdf",
+   "druckbild": false
+  },
+  {
+   "id": "boot_m",
+   "name": "Papierboot mittel",
+   "gruppe": "bestand",
+   "masse": "135 x 85 x 50 mm",
+   "volumen_ml": null,
+   "text": "Offene Schale für Snacks und Pommes, mittel. Das ist Form 2, im neuen Design das Inhouse Tray. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/boot_m.glb",
+   "platz": "platz_boot_m",
+   "druck": [
+    "bilder/muster/boot_m.jpg"
+   ],
+   "renders": [
+    "galerie/boot_m.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "schale",
+    "unten": [
+     135,
+     85
+    ],
+    "oben": [
+     155,
+     105
+    ],
+    "h": 49,
+    "farbe": "#f4efe6"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Papierboot mittel 135x85x50mm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "tuete",
+   "name": "Papiertragetasche",
+   "gruppe": "bestand",
+   "masse": "160 x 270 x 290 mm",
+   "volumen_ml": null,
+   "text": "Tragetasche aus Papier, 270 mm breit, 160 mm Seitenfalte, 290 mm hoch. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/tuete.glb",
+   "platz": "platz_tuete",
+   "druck": [
+    "bilder/muster/tuete.jpg"
+   ],
+   "renders": [
+    "galerie/tuete.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "tuete",
+    "b": 270,
+    "t": 160,
+    "h": 290,
+    "farbe": "#c9a77c"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Papiertragetasche- 160x270x290 mm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "becher",
+   "name": "Smoothiebecher 16 oz",
+   "gruppe": "bestand",
+   "masse": "16 oz",
+   "volumen_ml": 473,
+   "text": "Becher für Smoothies und kalte Drinks, 16 oz entsprechen 473 ml. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/becher.glb",
+   "platz": "platz_becher",
+   "druck": [
+    "bilder/muster/becher.jpg"
+   ],
+   "renders": [
+    "galerie/becher.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "becher",
+    "d_oben": 90,
+    "d_unten": 60,
+    "h": 135,
+    "farbe": "#fcfaf7"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Smoothiebecher - 16 OZ.PDF",
+   "druckbild": false
+  },
+  {
+   "id": "serviette",
+   "name": "Servietten",
+   "gruppe": "bestand",
+   "masse": "33 x 33 cm, Viertelfaltung",
+   "volumen_ml": null,
+   "text": "Servietten 33 x 33 cm, auf Viertel gefaltet 165 x 165 mm. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/serviette.glb",
+   "platz": "platz_serviette",
+   "druck": [
+    "bilder/muster/serviette.jpg"
+   ],
+   "renders": [
+    "galerie/serviette.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "stapel",
+    "b": 165,
+    "t": 165,
+    "h": 22,
+    "farbe": "#fcfaf7"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Servietten - 1-4 Faltung 33x33 cm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "tablett",
+   "name": "Tablettpapier",
+   "gruppe": "bestand",
+   "masse": "30 x 21 cm",
+   "volumen_ml": null,
+   "text": "Tablettauflage aus Papier mit runden Ecken. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/tablett.glb",
+   "platz": "platz_tablett",
+   "druck": [
+    "bilder/muster/tablett.jpg"
+   ],
+   "renders": [
+    "galerie/tablett.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "stapel",
+    "b": 300,
+    "t": 210,
+    "h": 8,
+    "farbe": "#fcfaf7",
+    "rund": 40
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Tablettpapier  30x21.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "tuch",
+   "name": "Feuchttücher",
+   "gruppe": "bestand",
+   "masse": "6 x 8 cm",
+   "volumen_ml": null,
+   "text": "Einzeln verpackte Erfrischungstücher. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/tuch.glb",
+   "platz": "platz_tuch",
+   "druck": [
+    "bilder/muster/tuch.jpg"
+   ],
+   "renders": [
+    "galerie/tuch.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "stapel",
+    "b": 80,
+    "t": 60,
+    "h": 4,
+    "farbe": "#fcfaf7",
+    "anzahl": 3
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Feuchttücher- 6x8 cm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "halm",
+   "name": "Papierstrohhalm",
+   "gruppe": "bestand",
+   "masse": "im Muster ohne Maßangabe",
+   "volumen_ml": null,
+   "text": "Strohhalm aus Papier. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/halm.glb",
+   "platz": "platz_halm",
+   "druck": [
+    "bilder/muster/halm.jpg"
+   ],
+   "renders": [
+    "galerie/halm.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "halm",
+    "d": 6,
+    "l": 200,
+    "anzahl": 5,
+    "farbe": "#fcfaf7"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Mmaah Papierstrohhalm.pdf",
+   "druckbild": false
+  },
+  {
+   "id": "dessert",
+   "name": "Dessertbox",
+   "gruppe": "bestand",
+   "masse": "13 x 12,6 x 4 cm",
+   "volumen_ml": null,
+   "text": "Kissenschachtel für Desserts. Vorlage vom Lieferanten, Druckbild folgt.",
+   "glb": "modelle/pakete/dessert.glb",
+   "platz": "platz_dessert",
+   "druck": [
+    "bilder/muster/dessert.jpg"
+   ],
+   "renders": [
+    "galerie/dessert.jpg"
+   ],
+   "faltbar": false,
+   "form": {
+    "typ": "kissen",
+    "b": 130,
+    "t": 126,
+    "h": 40,
+    "farbe": "#fcfaf7"
+   },
+   "glb_vorhanden": true,
+   "quelle": "quelle/verpackungsmuster_2026-12-02/Dessertbox 13x12,6x4 cm.jpeg",
+   "druckbild": false
+  }
+ ],
+ "galerie": [
+  {
+   "bild": "../druck/big.png",
+   "titel": "THE BIG BOX · Druckdesign",
+   "rahmen": 1
+  },
+  {
+   "bild": "../druck/mini.png",
+   "titel": "THE MINI · Druckdesign",
+   "rahmen": 2
+  },
+  {
+   "bild": "../druck/bucket.png",
+   "titel": "THE BUCKET · Druckdesign",
+   "rahmen": 3
+  },
+  {
+   "bild": "../druck/pocket.png",
+   "titel": "THE POCKET · Druckdesign",
+   "rahmen": 4
+  },
+  {
+   "bild": "../druck/tray2.png",
+   "titel": "INHOUSE TRAY · Druckdesign",
+   "rahmen": 5
+  },
+  {
+   "bild": "../druck/tray3.png",
+   "titel": "INHOUSE TRAY S · Druckdesign",
+   "rahmen": 6
+  },
+  {
+   "bild": "../img/lineup.jpg",
+   "titel": "Die Familie · Blender Render",
+   "rahmen": 7
+  },
+  {
+   "bild": "../img/big_detail.jpg",
+   "titel": "The Big Box · Detail",
+   "rahmen": 8
+  },
+  {
+   "bild": "../img/bucket_offen.jpg",
+   "titel": "The Bucket · offen",
+   "rahmen": 9
+  },
+  {
+   "bild": "../img/mini_offen.jpg",
+   "titel": "The Mini · offen",
+   "rahmen": 10
+  },
+  {
+   "bild": "galerie/raum_totale.jpg",
+   "titel": "Der Showroom · Blender Render",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/raum_fensterlicht.jpg",
+   "titel": "Fensterlicht · Blender Render",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/raum_neon.jpg",
+   "titel": "파워푸드 Neon · Blender Render",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/raum_regal.jpg",
+   "titel": "Das Regal · Blender Render",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/raum_tisch.jpg",
+   "titel": "Der Tisch · Blender Render",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/caddy_totale.jpg",
+   "titel": "Der Mmaah Caddy · Caddy Grundmodell: Volkswagen caddy 2017 von achrixx, CC BY 4.0",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/caddy_vorn.jpg",
+   "titel": "Caddy vorne · Caddy Grundmodell: Volkswagen caddy 2017 von achrixx, CC BY 4.0",
+   "rahmen": null
+  },
+  {
+   "bild": "galerie/caddy_heck.jpg",
+   "titel": "Caddy Heck · Caddy Grundmodell: Volkswagen caddy 2017 von achrixx, CC BY 4.0",
+   "rahmen": null
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285.85mm" height="358.12mm" viewBox="-142.92 -255.06 285.85 358.12">
+<style>
+@font-face{font-family:Archivo;src:url(../assets/fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:BHS;src:url(../assets/fonts/BlackHanSans-Regular.ttf) format('truetype')}
+@font-face{font-family:Geist;src:url(../assets/fonts/geist.woff2) format('woff2')}
+.cut{fill:none;stroke:#e30613;stroke-width:.3}.fold{fill:none;stroke:#00a650;stroke-width:.3;stroke-dasharray:3 1.6}
+</style>
+<title>MMAAH THE BIG BOX 빅박스 Druckdesign</title><defs>
+<clipPath id="c0"><polygon points="-85.00,-45.00 85.00,-45.00 85.00,45.00 -85.00,45.00"/></clipPath>
+<clipPath id="c1"><polygon points="-85.00,-45.00 -99.00,-97.06 99.00,-97.06 85.00,-45.00"/></clipPath>
+<clipPath id="c2"><polygon points="85.00,45.00 99.00,97.06 -99.00,97.06 -85.00,45.00"/></clipPath>
+<clipPath id="c3"><polygon points="-85.00,45.00 -136.92,59.50 -136.92,-59.50 -85.00,-45.00"/></clipPath>
+<clipPath id="c4"><polygon points="85.00,-45.00 136.92,-59.50 136.92,59.50 85.00,45.00"/></clipPath>
+<clipPath id="c5"><polygon points="85.00,-45.00 99.00,-97.06 122.86,-83.23"/></clipPath>
+<clipPath id="c6"><polygon points="85.00,-45.00 122.86,-83.23 136.92,-59.50"/></clipPath>
+<clipPath id="c7"><polygon points="-85.00,-45.00 -99.00,-97.06 -122.86,-83.23"/></clipPath>
+<clipPath id="c8"><polygon points="-85.00,-45.00 -122.86,-83.23 -136.92,-59.50"/></clipPath>
+<clipPath id="c9"><polygon points="85.00,45.00 99.00,97.06 122.86,83.23"/></clipPath>
+<clipPath id="c10"><polygon points="85.00,45.00 122.86,83.23 136.92,59.50"/></clipPath>
+<clipPath id="c11"><polygon points="-85.00,45.00 -99.00,97.06 -122.86,83.23"/></clipPath>
+<clipPath id="c12"><polygon points="-85.00,45.00 -122.86,83.23 -136.92,59.50"/></clipPath>
+<clipPath id="c13"><polygon points="-99.00,-97.06 -100.00,-98.06 -100.00,-217.06 100.00,-217.06 100.00,-98.06 99.00,-97.06"/></clipPath>
+<clipPath id="c14"><polygon points="-100.00,-217.06 -114.00,-203.06 -114.00,-112.06 -100.00,-98.06"/></clipPath>
+<clipPath id="c15"><polygon points="100.00,-98.06 114.00,-112.06 114.00,-203.06 100.00,-217.06"/></clipPath>
+<clipPath id="c16"><polygon points="100.00,-217.06 84.00,-237.06 22.00,-237.06 -22.00,-237.06 -84.00,-237.06 -100.00,-217.06"/></clipPath>
+<clipPath id="c17"><polygon points="22.00,-237.06 22.00,-244.06 21.76,-245.61 21.05,-247.00 19.94,-248.11 18.55,-248.82 17.00,-249.06 -18.55,-248.82 -19.94,-248.11 -21.05,-247.00 -21.76,-245.61 -22.00,-244.06 -22.00,-237.06"/></clipPath>
+</defs><g id="druck">
+<polygon points="-85.00,-45.00 85.00,-45.00 85.00,45.00 -85.00,45.00" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,-45.00 -99.00,-97.06 99.00,-97.06 85.00,-45.00" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,45.00 99.00,97.06 -99.00,97.06 -85.00,45.00" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,45.00 -136.92,59.50 -136.92,-59.50 -85.00,-45.00" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,-45.00 136.92,-59.50 136.92,59.50 85.00,45.00" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,-45.00 99.00,-97.06 122.86,-83.23" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,-45.00 122.86,-83.23 136.92,-59.50" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,-45.00 -99.00,-97.06 -122.86,-83.23" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,-45.00 -122.86,-83.23 -136.92,-59.50" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,45.00 99.00,97.06 122.86,83.23" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="85.00,45.00 122.86,83.23 136.92,59.50" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,45.00 -99.00,97.06 -122.86,83.23" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-85.00,45.00 -122.86,83.23 -136.92,59.50" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-99.00,-97.06 -100.00,-98.06 -100.00,-217.06 100.00,-217.06 100.00,-98.06 99.00,-97.06" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="-100.00,-217.06 -114.00,-203.06 -114.00,-112.06 -100.00,-98.06" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="100.00,-98.06 114.00,-112.06 114.00,-203.06 100.00,-217.06" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="100.00,-217.06 84.00,-237.06 22.00,-237.06 -22.00,-237.06 -84.00,-237.06 -100.00,-217.06" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="22.00,-237.06 22.00,-244.06 21.76,-245.61 21.05,-247.00 19.94,-248.11 18.55,-248.82 17.00,-249.06 -18.55,-248.82 -19.94,-248.11 -21.05,-247.00 -21.76,-245.61 -22.00,-244.06 -22.00,-237.06" fill="#4f0423" stroke="#4f0423" stroke-width="3" stroke-linejoin="round"/>
+<g clip-path="url(#c0)"><g transform="translate(0.00 0.00) rotate(0.00)"><text x="0.00" y="-4.50" font-family="BHS, sans-serif" font-size="17.00" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="middle" fill="#fcfaf7" opacity="1">맛있게 드세요</text><text x="0.00" y="12.60" font-family="Archivo, sans-serif" font-size="5.95" font-weight="800" font-stretch="100%" letter-spacing="0.12em" text-anchor="middle" fill="#fcfaf7" opacity="1">LASS ES DIR SCHMECKEN</text><text x="0.00" y="32.40" font-family="Archivo, sans-serif" font-size="3.74" font-weight="700" font-stretch="100%" letter-spacing="0.1em" text-anchor="middle" fill="#fcfaf7" opacity="0.7">MMAAH.DE  ·  @MMAAH_BBQ  ·  EAT KOREAN SINCE 2012</text></g></g>
+<g clip-path="url(#c1)"><g transform="translate(0.00 -71.03) rotate(0.00)"><text x="0.00" y="-10.41" font-family="Archivo, sans-serif" font-size="4.43" font-weight="800" font-stretch="100%" letter-spacing="0.08em" text-anchor="middle" fill="#ff4005" opacity="1">SO SAGT MAN IN KOREA HALLO:</text><text x="0.00" y="6.25" font-family="BHS, sans-serif" font-size="15.62" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="middle" fill="#fcfaf7" opacity="1">밥 먹었어?</text><text x="0.00" y="15.62" font-family="Archivo, sans-serif" font-size="4.43" font-weight="800" font-stretch="100%" letter-spacing="0.04em" text-anchor="middle" fill="#fcfaf7" opacity="1">HAST DU SCHON GEGESSEN?  JETZT JA.</text><text x="0.00" y="22.91" font-family="Archivo, sans-serif" font-size="3.12" font-weight="700" font-stretch="100%" letter-spacing="0.12em" text-anchor="middle" fill="#fcfaf7" opacity="0.75">♻  PACKAGING MICROWAVABLE  ·  @MMAAH_BBQ</text></g></g>
+<g clip-path="url(#c2)"><g transform="translate(0.00 71.03) rotate(180.00)"><svg x="-23.18" y="-1.03" width="46.37" height="14.53" viewBox="0 0 509.47 159.71"><path fill="#ff4005" d="M39.6,73.32c-.86,1.76-39.6,86.39-39.6,86.39h409.58c22.83,0,32.44-14.03,37.08-23.95C452.17,123.98,509.47,0,509.47,0c0,0-393.87,41.55-433.73,45.43-28.08,2.74-34.21,24.2-36.14,27.89"></path><path fill="#fff" d="M466.58,32.98c-5.47,0-9.86,3.84-9.86,9.23s4.39,9.23,9.86,9.23,9.83-3.89,9.83-9.23-4.39-9.23-9.83-9.23M466.58,50.1c-4.67,0-8.38-3.36-8.38-7.89s3.7-7.89,8.38-7.89,8.35,3.31,8.35,7.89-3.7,7.89-8.35,7.89M461,42.17c0,3.18,2.28,5.22,5.81,5.22,2.53,0,4.44-1.2,4.98-2.98l-3.87-1.44c-.05.64-.37,1.17-1.14,1.17-.83,0-1.45-.48-1.45-1.97s.62-1.97,1.45-1.97c.76,0,1.08.53,1.14,1.18l3.87-1.47c-.54-1.76-2.45-2.96-4.98-2.96-3.53,0-5.81,2.06-5.81,5.22"></path><path fill="#fff" d="M395.54,136.75c-2.41.08-4.72-.33-6.93-1.28-4.93-2.15-6.68-6.31-4.77-11.4,1.2-3.21,3.29-5.78,5.91-7.88,5.54-4.42,11.84-6.62,18.92-6.29,2.1.1,4.14.6,6.02,1.6,4.03,2.14,5.58,5.93,4.26,10.35-1.05,3.53-3.17,6.31-5.96,8.56-5.1,4.12-10.94,6.23-17.46,6.34"></path><path fill="#fff" d="M419.57,103.02s33.61-67.61,34.07-68.45c.67-1.23-.47-1.23-.47-1.23,0,0-34.24,3.47-35.38,3.61-1.14.14-1.32,1.13-1.32,1.13l-19.26,67.68s-.27,1.08.95.9c1.07-.15,15.27-1.84,19.94-2.49,1.03-.14,1.47-1.16,1.47-1.16"></path><path fill="#fff" d="M216.83,58.51c-1.43-.47-2.99-.76-4.49-.8-8.37-.19-15.67,2.56-21.93,8.01,0,0-3.21,3.08-4.51,4.3-.02-.18-.05-.48-.07-.78-.24-3.41-1.58-5.64-5.21-6.75-10.2-3.07-18.68,2.08-22.41,5.51,0,0-3.24,3.07-4.53,4.3-.02-.18-.03-.48-.05-.78-.37-3.55-2.33-6.66-11.1-7.04-6.5-.19-12.65,3.04-15.97,5.99,0,0-3.28,3.07-4.57,4.28-.02-.18-.12-.53-.14-.82-.61-3.9-4.58-6.04-11.93-6.06-5.62.19-11.79,2.39-17.67,8.55l-.72.72c.81-2.58,1.22-4.34,2.08-7.08-.59.06-.95.08-1.32.12-5.97.61-13.28,1.35-20.51,2.1-.92.09-1.04.3-1.28.71-3.16,5.59-21.65,46.64-27.88,59.32,0,0-2.93,3.98-2.89,3.98,7.14,0,22.62.02,22.67.01.83-.02,1.03-.38,1.41-1.16.57-1.17,20.92-41.91,23.12-46.13.85-1.53,2.13-1.93,3.5-1.57.97.24,1.65,1.03,1.12,2.54-.22.7-19.52,39.23-22.44,45.08-.35.71,0,1.23.75,1.22,5.2,0,21.47,0,21.85.02.91,0,.99-.35,1.39-1.17.47-.95,22.65-45.96,24-48.59.59-1.38,1.87-2,3.35-1.58,1.21.32,1.68,1.4,1.2,2.64-.26.91-20.18,41.78-22.99,47.58-.33.68-.05,1.1.67,1.11,5.22.01,23.51.01,23.57,0,.72-.05.92-.41,1.28-1.16.57-1.17,25.12-51.56,25.43-52.1.9-1.6,1.64-2.17,3.46-1.87,1.61.35,1.86,1.88,1.47,2.76-.34.71-21.36,43.66-25.03,51.22-.33.69-.19,1.16.29,1.16,4.56.02,24.81,0,24.82,0,.86,0,1.05-.36,1.44-1.16.56-1.15.31-.82,26.44-54.95.85-1.81,2.15-2.27,3.64-1.81,1.75.5,1.49,1.93,1.09,3.01-.65,1.41-19.24,38.21-19.59,43.69-.41,4.5,1.31,8.56,7.12,10.36,5.56,1.59,10.57,1.32,16.12-.11.82-.2,1.29-.62,1.65-1.39,3.97-8.49,8.24-17.45,12.27-25.92,5.04-10.57,10.15-21.11,15.18-31.69,1.28-2.68,2.26-5.47,2.55-8.48.43-4.54-1.57-7.98-5.71-9.33"></path><path fill="#fff" d="M252.19,135.47c4.19-10.07,29.28-72.46,33.82-83.71.61-1.51-.59-1.32-.59-1.32l-53.11,5.44.76,4.55s-30.88,64.99-35.4,74.69c-.3.64-.09,1.17.53,1.17,3.41.01,14.95-.03,20.4,0,.82,0,1.29-.24,1.67-1,1.35-3.16,4.09-9.94,5.27-12.84.18-.35.46-.78,1.31-.87.4-.03,4.31-.2,6.83-.28-.99,2.53-3.75,9.34-5.57,13.85-.3.78.15,1.16.86,1.15,5.02,0,13.18,0,22.17,0,.51,0,.92-.46,1.08-.89M245.59,82c-.51,1.66-3.1,10.95-5.46,20.17-.43,1.76-1.77,1.71-2.7,1.81-3.15.27-3.75.34-3.75.34,4.33-9.48,7.03-13.75,11.32-23.14,0,0,.9-.03.87-.03"></path><path fill="#fff" d="M309.8,135.12c10.1-26.31,30.67-79.95,34.27-89.31.3-.78-.34-1.3-.77-1.25-11.42,1.17-40.71,4.14-49.92,5.08-.76.08-1.15.37-1.43,1.06-10.39,25.71-30.83,76.18-34.14,84.42-.28.72.5,1.18.98,1.18h18.71c.74,0,1.11-.31,1.4-.94,1.24-3.07,4.95-12.25,6.15-15.26.15-.32.39-.75,1.18-.78.77-.06,3.86-.17,6.27-.25-1.5,3.85-4.75,11.86-6.49,16.08-.16.4-.04,1.14.88,1.15,6.58,0,14.63,0,21.42,0,.91,0,1.22-.41,1.49-1.16M306.84,75.18c-.51,1.7-3.69,12.46-6.05,21.67-.44,1.76-1.79,1.66-2.71,1.76-3.14.28-3.71.33-3.71.33,4.34-9.48,7.41-14.69,11.71-24.08,0,0,.91-.04.87-.03"></path><path fill="#fff" d="M383.46,40.46c-.68.07-1.11.37-1.35,1.05-1.06,2.89-16,41.67-19.37,50.46-.2.48-.4.85-1.13.99-1.33.14-2.15.2-3.91.33,4.45-11.76,14.7-37.9,19.58-50.82.19-.5.18-1.42-.62-1.33-4.68.48-19.42,1.99-25.09,2.58-.82.09-1.26.42-1.55,1.22-3.1,8.32-31.94,82.95-34.62,90.16-.27.72.05,1.19.74,1.19,4,0,17.21,0,23.85,0,.95,0,1.39-.32,1.72-1.19,1.7-4.64,4.06-10.37,6.7-17.29.14-.36.36-.87,1.05-.93.56-.03,2.11-.12,3.88-.17-4.49,11.86-2.95,7.48-7.07,18.4-.14.36.23,1.18,1.04,1.18,4.25,0,17.35,0,24.72,0,1.27.01,1.81-.48,2.24-1.62,5.31-13.99,10.68-27.96,16.03-41.95,6.33-16.52,17.82-46.65,20.51-53.79.24-.62.01-1.28-.6-1.21"></path></svg><text x="0.00" y="18.52" font-family="Archivo, sans-serif" font-size="3.26" font-weight="800" font-stretch="100%" letter-spacing="0.18em" text-anchor="middle" fill="#fcfaf7" opacity="1">KOREAN STREET FOOD</text></g></g>
+<g clip-path="url(#c3)"><g transform="translate(-110.96 0.00) rotate(-90.00)"><text x="0.00" y="-2.60" font-family="Archivo, sans-serif" font-size="10.38" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="middle" fill="#ff4005" opacity="1" textLength="109.48" lengthAdjust="spacingAndGlyphs">EAT KOREAN</text><text x="0.00" y="25.96" font-family="BHS, sans-serif" font-size="29.08" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="middle" fill="#ff4005" opacity="1" textLength="116.62" lengthAdjust="spacingAndGlyphs">먹자</text></g></g>
+<g clip-path="url(#c4)"><g transform="translate(110.96 0.00) rotate(90.00)"><rect x="-47.60" y="-18.69" width="95.20" height="32.19" rx="2" fill="none"/><text x="-42.84" y="-10.38" font-family="Archivo, sans-serif" font-size="5.19" font-weight="900" font-stretch="100%" letter-spacing="0.1em" text-anchor="start" fill="#fcfaf7" opacity="1">BESTELLUNG</text><line x1="-42.84" y1="-3.12" x2="42.84" y2="-3.12" stroke="#fcfaf7" stroke-width=".3"/><rect x="-42.84" y="3.03" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="-38.04" y="5.83" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">SCHARF</text><rect x="-14.28" y="3.03" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="-9.48" y="5.83" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">MILD</text><rect x="9.52" y="3.03" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="14.32" y="5.83" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">EXTRA SAUCE</text><rect x="-42.84" y="12.38" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="-38.04" y="15.18" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">VEGGIE</text><rect x="-14.28" y="12.38" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="-9.48" y="15.18" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">REIS</text><rect x="9.52" y="12.38" width="3.20" height="3.20" fill="none" stroke="#fcfaf7" stroke-width=".35"/><text x="14.32" y="15.18" font-family="Archivo, sans-serif" font-size="2.62" font-weight="800" font-stretch="100%" letter-spacing="0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">FRIES</text></g></g>
+<g clip-path="url(#c13)"><g transform="translate(0.00 -157.06) rotate(-180.00)"><text x="0.00" y="-34.80" font-family="Archivo, sans-serif" font-size="4.32" font-weight="800" font-stretch="100%" letter-spacing="0.05em" text-anchor="middle" fill="#ff4005" opacity="1">LÖCHER OBEN? ABSICHT. DAMIT'S KNUSPRIG BLEIBT.</text><text x="0.00" y="-15.60" font-family="Archivo, sans-serif" font-size="12.00" font-weight="900" font-stretch="112%" letter-spacing="-0.02em" text-anchor="middle" fill="#fcfaf7" opacity="1">THE BIG BOX</text><text x="0.00" y="22.80" font-family="BHS, sans-serif" font-size="40.80" font-weight="900" font-stretch="100%" letter-spacing="-0.03em" text-anchor="middle" fill="#fcfaf7" opacity="1">빅박스</text><svg x="-32.00" y="21.80" width="64.00" height="36.80" viewBox="0 58 160 92"><path d="M127.713 103.007C139.718 74.176 108.253 45.1579 82.7488 66.4524C69.4715 78.0261 75.4175 99.1026 65.3428 112.759C62.9808 115.667 59.8833 117.579 57.4551 120.175H89.0216C93.0452 113.997 95.4695 109.493 97.5475 101.579C97.7498 100.808 98.0067 100.165 98.8939 100.282C99.6799 100.383 99.6449 101.069 99.4737 102.057C97.9755 108.847 94.8352 114.819 91.6638 120.179H118.031C122.483 115.009 125.616 108.773 127.709 103.011" fill="#3b8bff"/><path d="M160 116.064C160 93.8083 144.524 86.5908 132.675 84.6404C133.679 90.4214 133.13 96.7203 130.511 103.007C129.434 105.97 128.076 109.057 126.414 112.062C128.889 112.448 129.959 114.118 129.943 116.06C129.893 117.987 128.834 119.899 124.997 120.171H119.09C118.156 120.179 117.012 120.183 115.355 120.171H115.121C110.506 120.171 102.961 120.171 94.2987 120.171C93.5127 120.171 92.7149 120.171 91.9094 120.171C90.8121 120.171 89.7069 120.171 88.5823 120.171C87.7924 120.171 86.9947 120.171 86.1931 120.171C77.5387 120.171 68.398 120.171 60.2534 120.171C58.2883 120.171 56.366 120.171 54.5409 120.171C43.439 120.171 35.3177 120.171 35.0142 120.171C31.4848 120.242 30.0683 118.295 30.0839 116.06C30.154 113.81 32.1152 111.95 35.0142 111.95C35.9365 111.934 60.2223 111.95 60.2223 111.95C60.2223 111.95 61.2379 111.95 62.989 111.95C68.4486 103.907 68.8144 93.5125 70.834 84.002C52.3852 84.002 41.3337 84.002 35.0142 84.002C24.2702 84.002 0.393025 88.4399 0 116.029C0 140.224 16.6821 149.937 35.0142 149.937C47.6338 149.937 116.331 149.937 124.997 149.937C140.302 149.937 160 141.501 160 116.06" fill="#ff4005"/></svg></g></g>
+<g clip-path="url(#c14)"><g transform="translate(-107.00 -157.56) rotate(90.00)"><text x="0.00" y="2.24" font-family="Archivo, sans-serif" font-size="5.04" font-weight="900" font-stretch="100%" letter-spacing="0.12em" text-anchor="middle" fill="#fcfaf7" opacity="1">빨리빨리 · SCHNELL SCHNELL</text></g></g>
+<g clip-path="url(#c15)"><g transform="translate(107.00 -157.56) rotate(-90.00)"><text x="0.00" y="2.24" font-family="Archivo, sans-serif" font-size="5.04" font-weight="900" font-stretch="100%" letter-spacing="0.12em" text-anchor="middle" fill="#fcfaf7" opacity="1">빨리빨리 · SCHNELL SCHNELL</text></g></g>
+<g clip-path="url(#c16)"><g transform="translate(0.00 -227.06) rotate(-180.00)"><text x="-6.00" y="3.20" font-family="BHS, sans-serif" font-size="8.40" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="end" fill="#ff4005" opacity="1">밥 먹었어?</text><text x="-2.00" y="2.40" font-family="Archivo, sans-serif" font-size="4.80" font-weight="900" font-stretch="100%" letter-spacing="-0.02em" text-anchor="start" fill="#fcfaf7" opacity="1">HAST DU SCHON GEGESSEN?</text></g></g>
+<g clip-path="url(#c17)"><g transform="translate(0.32 -242.62) rotate(-171.10)"><text x="0.00" y="2.86" font-family="Archivo, sans-serif" font-size="8.94" font-weight="900" font-stretch="100%" letter-spacing="0.12em" text-anchor="middle" fill="#ff4005" opacity="1">PUSH</text></g></g>
+</g>
+<g id="stanze">
+<line class="fold" x1="-85.0" y1="-45.0" x2="85.0" y2="-45.0"/>
+<line class="fold" x1="85.0" y1="-45.0" x2="85.0" y2="45.0"/>
+<line class="fold" x1="-85.0" y1="45.0" x2="85.0" y2="45.0"/>
+<line class="fold" x1="-85.0" y1="-45.0" x2="-85.0" y2="45.0"/>
+<line class="fold" x1="-99.0" y1="-97.06" x2="-85.0" y2="-45.0"/>
+<line class="fold" x1="-99.0" y1="-97.06" x2="99.0" y2="-97.06"/>
+<line class="fold" x1="85.0" y1="-45.0" x2="99.0" y2="-97.06"/>
+<line class="fold" x1="85.0" y1="45.0" x2="99.0" y2="97.06"/>
+<line class="cut" x1="-99.0" y1="97.06" x2="99.0" y2="97.06"/>
+<line class="fold" x1="-99.0" y1="97.06" x2="-85.0" y2="45.0"/>
+<line class="fold" x1="-136.923" y1="59.5" x2="-85.0" y2="45.0"/>
+<line class="cut" x1="-136.923" y1="-59.5" x2="-136.923" y2="59.5"/>
+<line class="fold" x1="-136.923" y1="-59.5" x2="-85.0" y2="-45.0"/>
+<line class="fold" x1="85.0" y1="-45.0" x2="136.923" y2="-59.5"/>
+<line class="cut" x1="136.923" y1="-59.5" x2="136.923" y2="59.5"/>
+<line class="fold" x1="85.0" y1="45.0" x2="136.923" y2="59.5"/>
+<line class="cut" x1="99.0" y1="-97.06" x2="122.861" y2="-83.226"/>
+<line class="fold" x1="85.0" y1="-45.0" x2="122.861" y2="-83.226"/>
+<line class="cut" x1="122.861" y1="-83.226" x2="136.923" y2="-59.5"/>
+<line class="cut" x1="-122.861" y1="-83.226" x2="-99.0" y2="-97.06"/>
+<line class="fold" x1="-122.861" y1="-83.226" x2="-85.0" y2="-45.0"/>
+<line class="cut" x1="-136.923" y1="-59.5" x2="-122.861" y2="-83.226"/>
+<line class="cut" x1="99.0" y1="97.06" x2="122.861" y2="83.226"/>
+<line class="fold" x1="85.0" y1="45.0" x2="122.861" y2="83.226"/>
+<line class="cut" x1="122.861" y1="83.226" x2="136.923" y2="59.5"/>
+<line class="cut" x1="-122.861" y1="83.226" x2="-99.0" y2="97.06"/>
+<line class="fold" x1="-122.861" y1="83.226" x2="-85.0" y2="45.0"/>
+<line class="cut" x1="-136.923" y1="59.5" x2="-122.861" y2="83.226"/>
+<line class="cut" x1="-100.0" y1="-98.06" x2="-99.0" y2="-97.06"/>
+<line class="fold" x1="-100.0" y1="-217.06" x2="-100.0" y2="-98.06"/>
+<line class="fold" x1="-100.0" y1="-217.06" x2="100.0" y2="-217.06"/>
+<line class="fold" x1="100.0" y1="-217.06" x2="100.0" y2="-98.06"/>
+<line class="cut" x1="99.0" y1="-97.06" x2="100.0" y2="-98.06"/>
+<line class="cut" x1="-114.0" y1="-203.06" x2="-100.0" y2="-217.06"/>
+<line class="cut" x1="-114.0" y1="-203.06" x2="-114.0" y2="-112.06"/>
+<line class="cut" x1="-114.0" y1="-112.06" x2="-100.0" y2="-98.06"/>
+<line class="cut" x1="100.0" y1="-98.06" x2="114.0" y2="-112.06"/>
+<line class="cut" x1="114.0" y1="-203.06" x2="114.0" y2="-112.06"/>
+<line class="cut" x1="100.0" y1="-217.06" x2="114.0" y2="-203.06"/>
+<line class="cut" x1="84.0" y1="-237.06" x2="100.0" y2="-217.06"/>
+<line class="cut" x1="22.0" y1="-237.06" x2="84.0" y2="-237.06"/>
+<line class="fold" x1="-22.0" y1="-237.06" x2="22.0" y2="-237.06"/>
+<line class="cut" x1="-84.0" y1="-237.06" x2="-22.0" y2="-237.06"/>
+<line class="cut" x1="-100.0" y1="-217.06" x2="-84.0" y2="-237.06"/>
+<line class="cut" x1="22.0" y1="-244.06" x2="22.0" y2="-237.06"/>
+<line class="cut" x1="21.755" y1="-245.605" x2="22.0" y2="-244.06"/>
+<line class="cut" x1="21.045" y1="-246.999" x2="21.755" y2="-245.605"/>
+<line class="cut" x1="19.939" y1="-248.105" x2="21.045" y2="-246.999"/>
+<line class="cut" x1="18.545" y1="-248.815" x2="19.939" y2="-248.105"/>
+<line class="cut" x1="17.0" y1="-249.06" x2="18.545" y2="-248.815"/>
+<line class="cut" x1="-18.545" y1="-248.815" x2="17.0" y2="-249.06"/>
+<line class="cut" x1="-19.939" y1="-248.105" x2="-18.545" y2="-248.815"/>
+<line class="cut" x1="-21.045" y1="-246.999" x2="-19.939" y2="-248.105"/>
+<line class="cut" x1="-21.755" y1="-245.605" x2="-21.045" y2="-246.999"/>
+<line class="cut" x1="-22.0" y1="-244.06" x2="-21.755" y2="-245.605"/>
+<line class="cut" x1="-22.0" y1="-244.06" x2="-22.0" y2="-237.06"/>
+<line class="cut" x1="-23.0" y1="76.46006146750116" x2="23.0" y2="76.46006146750116"/>
+<circle class="cut" cx="-45.0" cy="-111.34006146750117" r="2.5"/>
+<circle class="cut" cx="-27.0" cy="-111.34006146750117" r="2.5"/>
+<circle class="cut" cx="-9.0" cy="-111.34006146750117" r="2.5"/>
+<circle class="cut" cx="9.0" cy="-111.34006146750117" r="2.5"/>
+<circle class="cut" cx="27.0" cy="-111.34006146750117" r="2.5"/>
+<circle class="cut" cx="45.0" cy="-111.34006146750117" r="2.5"/>
+</g>
+</svg>

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "togo",
+  "name": "To go Box",
+  "masse": {
+   "nenn_mm": [
+    180,
+    100,
+    50
+   ],
+   "modell_mm": {
+    "breite": 202.1,
+    "hoehe": 49.2,
+    "tiefe": 119.9
+   }
+  },
+  "text": "Faltschachtel mit Klappdeckel, Steckverschluss und Eckzwickeln im roten Korean BBQ Express Druck für Chicken Bites und Hauptgerichte zum Mitnehmen.",
+  "glb": "modelle/pakete/togo.glb",
+  "platz": "platz_togo",
+  "quelle": "mmaah To go Box 180x100x50mm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "beilage",
+  "name": "Beilagenbox",
+  "masse": {
+   "nenn_mm": [
+    100,
+    100,
+    50
+   ],
+   "modell_mm": {
+    "breite": 122.2,
+    "hoehe": 49.2,
+    "tiefe": 120.0
+   }
+  },
+  "text": "Kleine quadratische Faltschachtel mit Klappdeckel im roten Mmaah Druck für Beilagen und Snacks.",
+  "glb": "modelle/pakete/beilage.glb",
+  "platz": "platz_beilage",
+  "quelle": "Mmaah Beilagenbox  100x100x50.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "deckelbox",
+  "name": "Box mit Deckel",
+  "masse": {
+   "nenn_mm": [
+    120,
+    120,
+    85
+   ],
+   "modell_mm": {
+    "breite": 153.9,
+    "hoehe": 85.1,
+    "tiefe": 152.9
+   }
+  },
+  "text": "Hohe Schale mit Stülpdeckel für Bowls und große Portionen zum Mitnehmen.",
+  "glb": "modelle/pakete/deckelbox.glb",
+  "platz": "platz_deckelbox",
+  "quelle": "Mmaah Box mit Deckel 120x120x85mm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "boot_k",
+  "name": "Papierboot klein",
+  "masse": {
+   "nenn_mm": [
+    107,
+    68,
+    40
+   ],
+   "modell_mm": {
+    "breite": 129.1,
+    "hoehe": 38.9,
+    "tiefe": 87.9
+   }
+  },
+  "text": "Offenes Papierboot für Pommes, Bites und kleine Portionen zum Sofortessen.",
+  "glb": "modelle/pakete/boot_k.glb",
+  "platz": "platz_boot_k",
+  "quelle": "Mmaah Papierboot klein107x68x40mm  .pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "boot_m",
+  "name": "Papierboot mittel",
+  "masse": {
+   "nenn_mm": [
+    135,
+    85,
+    50
+   ],
+   "modell_mm": {
+    "breite": 156.9,
+    "hoehe": 49.1,
+    "tiefe": 104.7
+   }
+  },
+  "text": "Offenes Papierboot für Snacks und größere Portionen zum Sofortessen.",
+  "glb": "modelle/pakete/boot_m.glb",
+  "platz": "platz_boot_m",
+  "quelle": "Mmaah Papierboot mittel 135x85x50mm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "tuete",
+  "name": "Papiertragetasche",
+  "masse": {
+   "nenn_mm": [
+    270,
+    160,
+    290
+   ],
+   "modell_mm": {
+    "breite": 270.0,
+    "hoehe": 387.1,
+    "tiefe": 160.0
+   }
+  },
+  "text": "Papiertragetasche mit Kordelgriffen, in die mehrere Boxen und Becher passen.",
+  "glb": "modelle/pakete/tuete.glb",
+  "platz": "platz_tuete",
+  "quelle": "Mmaah Papiertragetasche- 160x270x290 mm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "becher",
+  "name": "Smoothiebecher 16 oz",
+  "masse": {
+   "nenn_mm": [
+    98,
+    98,
+    131
+   ],
+   "modell_mm": {
+    "breite": 99.9,
+    "hoehe": 131.3,
+    "tiefe": 99.9
+   }
+  },
+  "text": "Klarer Becher mit 16 oz, rund 470 ml, für Smoothies und kalte Getränke.",
+  "glb": "modelle/pakete/becher.glb",
+  "platz": "platz_becher",
+  "quelle": "Mmaah Smoothiebecher - 16 OZ.PDF",
+  "art": "bestand"
+ },
+ {
+  "id": "serviette",
+  "name": "Servietten",
+  "masse": {
+   "nenn_mm": [
+    165,
+    165,
+    19
+   ],
+   "modell_mm": {
+    "breite": 166.8,
+    "hoehe": 18.7,
+    "tiefe": 167.1
+   }
+  },
+  "text": "Papierservietten 33 x 33 cm mit Prägung, in Viertelfaltung gestapelt.",
+  "glb": "modelle/pakete/serviette.glb",
+  "platz": "platz_serviette",
+  "quelle": "Mmaah Servietten - 1-4 Faltung 33x33 cm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "tablett",
+  "name": "Tablettpapier",
+  "masse": {
+   "nenn_mm": [
+    300,
+    210,
+    2
+   ],
+   "modell_mm": {
+    "breite": 300.0,
+    "hoehe": 2.4,
+    "tiefe": 210.0
+   }
+  },
+  "text": "Tablettpapier mit runden Ecken als Unterlage auf dem Tablett.",
+  "glb": "modelle/pakete/tablett.glb",
+  "platz": "platz_tablett",
+  "quelle": "Mmaah Tablettpapier  30x21.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "tuch",
+  "name": "Feuchttücher",
+  "masse": {
+   "nenn_mm": [
+    60,
+    80,
+    3
+   ],
+   "modell_mm": {
+    "breite": 60.0,
+    "hoehe": 3.3,
+    "tiefe": 80.0
+   }
+  },
+  "text": "Einzeln verpacktes Erfrischungstuch im Beutel.",
+  "glb": "modelle/pakete/tuch.glb",
+  "platz": "platz_tuch",
+  "quelle": "Mmaah Feuchttücher- 6x8 cm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "halm",
+  "name": "Papierstrohhalm",
+  "masse": {
+   "nenn_mm": [
+    210,
+    8,
+    8
+   ],
+   "modell_mm": {
+    "breite": 210.0,
+    "hoehe": 8.0,
+    "tiefe": 8.0
+   }
+  },
+  "text": "Plastikfreier Papierstrohhalm für Smoothies und Softdrinks.",
+  "glb": "modelle/pakete/halm.glb",
+  "platz": "platz_halm",
+  "quelle": "Mmaah Papierstrohhalm.pdf",
+  "art": "bestand"
+ },
+ {
+  "id": "dessert",
+  "name": "Dessertbox",
+  "masse": {
+   "nenn_mm": [
+    130,
+    126,
+    40
+   ],
+   "modell_mm": {
+    "breite": 117.1,
+    "hoehe": 40.0,
+    "tiefe": 169.2
+   }
+  },
+  "text": "Kissenverpackung für Desserts und Süßes zum Mitnehmen.",
+  "glb": "modelle/pakete/dessert.glb",
+  "platz": "platz_dessert",
+  "quelle": "Dessertbox 13x12,6x4 cm.jpeg",
+  "art": "bestand"
+ },
+ {
+  "id": "big",
+  "name": "The Big Box",
+  "masse": {
+   "modell_mm": {
+    "breite": 163.1,
+    "hoehe": 64.2,
+    "tiefe": 112.1
+   }
+  },
+  "text": "Unser Entwurf: große Faltbox mit Klappdeckel, Lüftungslöchern und Zunge für Korean Fried Chicken zum Mitnehmen.",
+  "glb": "modelle/pakete/big.glb",
+  "platz": "platz_big",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ },
+ {
+  "id": "mini",
+  "name": "The Mini",
+  "masse": {
+   "modell_mm": {
+    "breite": 134.8,
+    "hoehe": 50.2,
+    "tiefe": 94.8
+   }
+  },
+  "text": "Unser Entwurf: kleine weiße Faltbox mit Klappdeckel für Snacks und kleine Portionen.",
+  "glb": "modelle/pakete/mini.glb",
+  "platz": "platz_mini",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ },
+ {
+  "id": "bucket",
+  "name": "The Bucket",
+  "masse": {
+   "modell_mm": {
+    "breite": 164.9,
+    "hoehe": 54.2,
+    "tiefe": 133.9
+   }
+  },
+  "text": "Unser Entwurf: Bucket mit Klappdeckel und Lüftungslöchern für die große Portion zum Teilen.",
+  "glb": "modelle/pakete/bucket.glb",
+  "platz": "platz_bucket",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ },
+ {
+  "id": "pocket",
+  "name": "The Pocket",
+  "masse": {
+   "modell_mm": {
+    "breite": 130.0,
+    "hoehe": 130.0,
+    "tiefe": 14.0
+   }
+  },
+  "text": "Unser Entwurf: flache Steckschachtel für den Cinnamon Pancake auf die Hand.",
+  "glb": "modelle/pakete/pocket.glb",
+  "platz": "platz_pocket",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ },
+ {
+  "id": "tray2",
+  "name": "Inhouse Tray",
+  "masse": {
+   "modell_mm": {
+    "breite": 155.1,
+    "hoehe": 49.4,
+    "tiefe": 104.9
+   }
+  },
+  "text": "Unser Entwurf: offenes Inhouse Tray auf Basis von Form 2, gleicher Boden wie die Big Box.",
+  "glb": "modelle/pakete/tray2.glb",
+  "platz": "platz_tray2",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ },
+ {
+  "id": "tray3",
+  "name": "Inhouse Tray S",
+  "masse": {
+   "modell_mm": {
+    "breite": 127.1,
+    "hoehe": 39.1,
+    "tiefe": 87.9
+   }
+  },
+  "text": "Unser Entwurf: offenes Inhouse Tray S auf Basis von Form 3, gleicher Boden wie The Mini.",
+  "glb": "modelle/pakete/tray3.glb",
+  "platz": "platz_tray3",
+  "quelle": "site/data/pakete.js",
+  "art": "entwurf"
+ }
+]
